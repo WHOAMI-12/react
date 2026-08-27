@@ -1,0 +1,23 @@
+*{
+    color:black;
+    
+}
+
+.navbar{
+    
+    height:30px ;
+    background-color:gray;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    color:white;
+    font-size:15px;
+    padding:10px    
+}
+
+.links{
+    width:1/2;
+    display:flex;
+    justify-content:space-evenly;
+    gap:40px
+}

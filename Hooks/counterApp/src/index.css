@@ -1,0 +1,21 @@
+*{
+  background-color:#111;
+  color:white
+}
+
+h1{
+  height:50px;
+  width:fit-content;
+  padding:25px 50px;
+  margin:40px 50px ;
+  background-color: red;
+  font-size:40px
+}
+
+button{
+  padding:10px 20px;
+  margin:10px;
+  background-color:#565454;
+  font-size:15px;
+  color:rgb(226, 211, 211)
+}
